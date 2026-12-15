@@ -42,7 +42,7 @@ A responsive admin dashboard for a subscription business. It shows monthly reven
 **Tech / skills tags:** React · TypeScript · Vite · Recharts · Data Visualization · Dashboard · Responsive Design · UI/UX
 **Live demo:** https://arifaks55.github.io/DemoPortfolyo/web/saas-dashboard/
 **Code:** https://github.com/arifaks55/DemoPortfolyo/tree/main/web/saas-dashboard
-**Cover image:** `web/saas-dashboard/screenshots/dashboard.png`
+**Cover image:** `docs/covers/pulse-analytics-cover.png` (1920×1080)
 
 ---
 
@@ -65,7 +65,7 @@ A conversion-focused landing page for a local restaurant: full-screen photo hero
 **Tech / skills tags:** React · TypeScript · Vite · Landing Page · Web Design · Responsive Design · Form Validation
 **Live demo:** https://arifaks55.github.io/DemoPortfolyo/web/bistro-landing/
 **Code:** https://github.com/arifaks55/DemoPortfolyo/tree/main/web/bistro-landing
-**Cover image:** `web/bistro-landing/screenshots/landing.png`
+**Cover image:** `docs/covers/maison-olive-cover.png` (1920×1080)
 
 ---
 
@@ -88,7 +88,7 @@ A cross-platform iOS/Android app for building daily habits. Users see today's co
 **Tech / skills tags:** React Native · Expo · TypeScript · Mobile App · iOS · Android · AsyncStorage · UI/UX
 **Live demo (runs in the browser):** https://arifaks55.github.io/DemoPortfolyo/mobile/habit-tracker/
 **Code:** https://github.com/arifaks55/DemoPortfolyo/tree/main/mobile/habit-tracker
-**Cover image:** `mobile/habit-tracker/screenshots/home.png`
+**Cover image:** `docs/covers/streaks-cover.png` (1920×1080)
 
 ---
 
@@ -111,7 +111,7 @@ A mobile shopping app for a fashion and accessories brand. Shoppers browse a pro
 **Tech / skills tags:** React Native · Expo · TypeScript · E-commerce · Mobile App · Shopify (integration-ready) · UI/UX
 **Live demo (runs in the browser):** https://arifaks55.github.io/DemoPortfolyo/mobile/shop-app/
 **Code:** https://github.com/arifaks55/DemoPortfolyo/tree/main/mobile/shop-app
-**Cover images:** `mobile/shop-app/screenshots/home.png`, `detail.png`
+**Cover image:** `docs/covers/atelier-shop-cover.png` (1920×1080)
 
 ---
 
