@@ -1,0 +1,61 @@
+name: Deploy demos to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            web/*/package-lock.json
+            mobile/*/package-lock.json
+
+      - name: Build web demos
+        run: |
+          for app in web/saas-dashboard web/bistro-landing; do
+            (cd $app && npm ci && npm run build)
+          done
+
+      - name: Build mobile demos (Expo web export)
+        run: |
+          for app in mobile/habit-tracker mobile/shop-app; do
+            (cd $app && npm ci && npx expo export --platform web)
+          done
+
+      - name: Assemble site
+        run: |
+          mkdir -p _site/web _site/mobile
+          cp site/index.html _site/index.html
+          touch _site/.nojekyll
+          for app in web/saas-dashboard web/bistro-landing mobile/habit-tracker mobile/shop-app; do
+            cp -r $app/dist _site/$app
+          done
+
+      - uses: actions/upload-pages-artifact@v3
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
