@@ -1,4 +1,16 @@
 import { useState, type FormEvent } from 'react'
+import hero from './assets/hero.jpg'
+import interior from './assets/interior.jpg'
+import dining from './assets/dining.jpg'
+import pasta from './assets/pasta.jpg'
+import terrace from './assets/terrace.jpg'
+
+const gallery = [
+  { src: interior, alt: 'Main dining room with warm lighting' },
+  { src: pasta, alt: 'Fresh pasta with pesto and cherry tomatoes' },
+  { src: dining, alt: 'Open dining hall with wooden tables' },
+  { src: terrace, alt: 'Terrace overlooking the water' },
+]
 
 const menu = [
   { cat: 'Starters', items: [
@@ -53,7 +65,7 @@ export default function App() {
         </div>
       </nav>
 
-      <header id="top" className="hero">
+      <header id="top" className="hero" style={{ backgroundImage: `linear-gradient(#0007,#000b), url(${hero})` }}>
         <p className="eyebrow">Mediterranean kitchen · Est. 2014</p>
         <h1>Seasonal food,<br />slow evenings.</h1>
         <p className="lead">Hand-made pasta, wood-fired mains and a cellar of small-grower wines.</p>
@@ -64,6 +76,13 @@ export default function App() {
         <div><strong>12</strong><span>local farms</span></div>
         <div><strong>4.9★</strong><span>1,200+ reviews</span></div>
         <div><strong>Tue–Sun</strong><span>17:30 – 23:00</span></div>
+      </section>
+
+      <section className="section">
+        <h2>Our space</h2>
+        <div className="gallery">
+          {gallery.map((g) => <img key={g.src} src={g.src} alt={g.alt} loading="lazy" />)}
+        </div>
       </section>
 
       <section id="menu" className="section">

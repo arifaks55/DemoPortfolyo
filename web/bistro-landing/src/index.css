@@ -7,7 +7,7 @@ a { color:inherit; text-decoration:none; }
 .brand { font-size:22px; font-weight:700; color:var(--olive); }
 .btn { display:inline-block; align-self:flex-start; background:var(--olive); color:#fff; border:0; padding:14px 28px; border-radius:999px; font:600 15px system-ui,sans-serif; cursor:pointer; }
 .btn:hover { background:#4a5830; } .btn.small { padding:8px 18px; font-size:13px; }
-.hero { min-height:100vh; display:flex; flex-direction:column; justify-content:center; padding:120px 5vw 60px; color:#fff; background:linear-gradient(#0008,#000a),radial-gradient(circle at 70% 30%,#7a8a4f,#2c3318 70%); }
+.hero { min-height:100vh; display:flex; flex-direction:column; justify-content:center; padding:120px 5vw 60px; color:#fff; background:#2c3318 center/cover no-repeat; }
 .eyebrow { letter-spacing:3px; text-transform:uppercase; font:13px system-ui,sans-serif; color:#e6d3a3; }
 .hero h1 { font-size:clamp(44px,8vw,96px); line-height:1.02; margin:12px 0; font-weight:400; }
 .lead { max-width:520px; font-size:20px; opacity:.9; margin-bottom:28px; }
@@ -30,3 +30,6 @@ em { color:#b91c1c; font-size:12px; font-style:normal; font-weight:400; }
 .confirm { max-width:520px; margin:0 auto; text-align:center; background:#fff; padding:40px; border-radius:20px; } .note { font:13px system-ui,sans-serif; color:#8a8070; }
 .foot { text-align:center; padding:30px; font:13px system-ui,sans-serif; color:#8a8070; }
 @media (max-width:640px){ form{grid-template-columns:1fr;} .nav div a:not(.btn){display:none;} }
+
+.gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
+.gallery img { width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:16px; display:block; }
