@@ -2,6 +2,8 @@
 
 Upwork ve Contra gibi platformlar için geliştirdiğim demo projeler.
 
+🌐 **Canlı demolar:** https://arifaks55.github.io/DemoPortfolyo/
+
 | Proje | Tür | Stack | Durum |
 |---|---|---|---|
 | [Pulse Analytics](web/saas-dashboard) | Web app / Dashboard | React, TS, Vite, Recharts | ✅ Hazır |
